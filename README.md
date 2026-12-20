@@ -21,8 +21,6 @@ The service provider and the `Excel` facade register through package discovery. 
 php artisan vendor:publish --tag=php-excel-config
 ```
 
-> The package is not released yet, and neither is php-excel. Until they are on Packagist, add both repositories to your `composer.json`: `{"type": "vcs", "url": "https://github.com/dskripchenko/laravel-php-excel"}` and `{"type": "vcs", "url": "https://github.com/dskripchenko/php-excel"}`, then require `dev-main`.
-
 ## Exports
 
 An export is a class that says where the rows come from and, optionally, how the sheet looks. Pick one source:

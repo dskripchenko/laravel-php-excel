@@ -21,8 +21,6 @@ composer require dskripchenko/laravel-php-excel
 php artisan vendor:publish --tag=php-excel-config
 ```
 
-> 本包尚未发布，php-excel 也是。在它们进入 Packagist 之前，请把两个仓库都加入您的 `composer.json`：`{"type": "vcs", "url": "https://github.com/dskripchenko/laravel-php-excel"}` 和 `{"type": "vcs", "url": "https://github.com/dskripchenko/php-excel"}`，然后要求 `dev-main`。
-
 ## 导出
 
 导出是一个类，说明行从哪里来，还可以说明工作表的外观。选择一个数据源：

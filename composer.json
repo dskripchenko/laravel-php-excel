@@ -11,15 +11,9 @@
             "email": "denskrp90@gmail.com"
         }
     ],
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/dskripchenko/php-excel"
-        }
-    ],
     "require": {
         "php": "^8.2",
-        "dskripchenko/php-excel": "@dev",
+        "dskripchenko/php-excel": "^1.0",
         "illuminate/bus": "^11.0 || ^12.0 || ^13.0",
         "illuminate/contracts": "^11.0 || ^12.0 || ^13.0",
         "illuminate/database": "^11.0 || ^12.0 || ^13.0",

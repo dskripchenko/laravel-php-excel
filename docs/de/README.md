@@ -21,8 +21,6 @@ Service Provider und Fassade `Excel` werden per Package Discovery registriert. U
 php artisan vendor:publish --tag=php-excel-config
 ```
 
-> Das Paket ist noch nicht veröffentlicht, php-excel ebenfalls nicht. Solange sie nicht auf Packagist liegen, tragen Sie beide Repositories in Ihre `composer.json` ein: `{"type": "vcs", "url": "https://github.com/dskripchenko/laravel-php-excel"}` und `{"type": "vcs", "url": "https://github.com/dskripchenko/php-excel"}`, und fordern Sie `dev-main` an.
-
 ## Exporte
 
 Ein Export ist eine Klasse, die sagt, woher die Zeilen kommen und optional, wie das Blatt aussieht. Wählen Sie eine Quelle:

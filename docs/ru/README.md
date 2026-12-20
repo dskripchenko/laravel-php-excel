@@ -21,8 +21,6 @@ composer require dskripchenko/laravel-php-excel
 php artisan vendor:publish --tag=php-excel-config
 ```
 
-> Пакет ещё не выпущен, как и php-excel. Пока их нет в Packagist, добавьте в `composer.json` оба репозитория: `{"type": "vcs", "url": "https://github.com/dskripchenko/laravel-php-excel"}` и `{"type": "vcs", "url": "https://github.com/dskripchenko/php-excel"}`, а затем запросите `dev-main`.
-
 ## Выгрузка
 
 Выгрузка — это класс, который говорит, откуда берутся строки, и при желании как выглядит лист. Выберите один источник:
